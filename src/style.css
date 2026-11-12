@@ -49,3 +49,24 @@
 .faq-answer-content p{font-size:13px;line-height:1.75;margin:0}
 @media(max-width:760px){.faq-trigger{padding:20px 18px}.faq-answer-content{padding:0 18px 22px}}
 @media(prefers-reduced-motion:reduce){.faq-item,.faq-trigger svg,.faq-answer{transition:none}}
+
+/* Contato legível, com o número visível e ações explícitas. */
+.header-phone.header-contact{display:flex;align-items:center;gap:12px;min-height:60px;color:#084864;background:#eef8fc;padding:10px 18px;border-radius:9px;flex-shrink:0}
+.phone-caption{display:block;font-size:15px;line-height:1.5;color:#285c72}.header-phone strong{display:block;font-size:23px;line-height:1.4;letter-spacing:.2px}
+.header-phone:hover{background:#dff2fa}.hero-phone{margin:0 0 20px}.hero-phone>span{display:block;font-size:16px;color:#365f71}.visible-phone{display:inline-block;font-size:30px;font-weight:700;line-height:1.6;color:#084864;letter-spacing:.3px;min-height:48px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}.contact-actions .button{min-height:56px;font-size:16px;padding:16px 20px;transform:none}.whatsapp-secondary{background:#fff;color:#084864;border-color:#7eaebe}.whatsapp-secondary:hover{background:#e2f3fa}
+.button{min-height:48px}.button:hover{transform:none}.contact-phone{display:flex;flex-direction:column;align-items:center;margin:20px 0 24px;gap:6px}.contact-phone>span{font-size:17px;color:#dbf3fb}.contact-phone>a{font-size:36px;line-height:1.5;font-weight:700;color:#fff;letter-spacing:.5px;min-height:48px}.final-actions{justify-content:center}.footer-phone{display:flex;flex-direction:column;gap:5px;min-height:60px;margin-top:10px;color:#084864}.footer-phone>span{font-size:16px}.footer-phone strong{font-size:24px;line-height:1.5;letter-spacing:.2px}
+.mobile-contact-bar{display:none}.menu-toggle{min-height:48px;align-items:center;gap:8px;font-size:15px}.contact-actions a:focus-visible,.header-phone:focus-visible,.footer-phone:focus-visible{outline-offset:4px}
+@media(min-width:901px) and (max-width:1100px){.nav{gap:20px}.header-inner .brand-logo{width:180px}.header-phone.header-contact{padding:10px 12px}.header-phone strong{font-size:20px}}
+@media(max-width:900px){
+ :root{--header-height:80px;--contact-bar-height:88px}
+ .header-inner{display:flex;gap:18px}
+ .header-inner .brand-logo{width:210px;max-width:100%}.menu-toggle{display:flex}
+ .header-phone.header-contact{grid-column:1 / -1;grid-row:2;justify-content:center;min-height:64px;padding:7px 12px}.phone-caption{font-size:15px}.header-phone strong{font-size:24px}
+ body{padding-bottom:calc(var(--contact-bar-height) + env(safe-area-inset-bottom,0px))}
+ html{scroll-padding-bottom:calc(var(--contact-bar-height) + env(safe-area-inset-bottom,0px) + 16px)}
+ .mobile-contact-bar{position:fixed;bottom:0;left:0;right:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #bddae5;box-shadow:0 -3px 15px #0848640d}
+ .mobile-contact-bar .button{min-height:64px;padding:14px 10px;font-size:18px;font-weight:650;gap:10px;line-height:1.4;transform:none}.mobile-contact-bar .button>svg:last-child:not(:first-child){display:none}.mobile-whatsapp{background:#146c51;color:#fff}.mobile-whatsapp:hover{background:#10563f}
+ .contact-actions{flex-direction:column;align-items:stretch}.contact-actions .button{width:100%;min-height:56px;font-size:16px}.visible-phone{font-size:29px}.contact-phone>a{font-size:31px}
+ .nav{max-height:calc(100dvh - var(--header-height) - var(--contact-bar-height) - env(safe-area-inset-bottom,0px))}
+}

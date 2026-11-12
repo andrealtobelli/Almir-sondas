@@ -1,7 +1,8 @@
 // Preencha apenas informações confirmadas. Telefone: somente dígitos, país + DDD + número.
 export const company = {
   name: 'Almir Sondas',
-  whatsapp: '5511996959997',
+  whatsapp: '5511996959997', // Número único para WhatsApp e ligações.
+  callsConfirmed: false, // Confirmar recebimento de chamadas comuns com o proprietário antes de publicar.
   location: 'Estado de São Paulo',
   businessInfo: '',
   regions: [],
@@ -80,3 +81,7 @@ export function getWhatsappUrl(message = company.message) {
     ? `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(message)}` : null;
 }
 export const whatsappUrl = getWhatsappUrl();
+
+// Derivados do número único acima; não duplicar telefone nos componentes.
+export const phoneUrl = `tel:+${company.whatsapp}`;
+export const phoneDisplay = company.whatsapp.replace(/^55(\d{2})(\d{5})(\d{4})$/, '($1) $2-$3');

@@ -20,3 +20,7 @@ Revise também o texto institucional em src/main.jsx com a empresa. Não foram i
 A foto do destaque foi fornecida por link pelo usuário (Potavell) e é servida localmente em public/poco-artesiano.png; fontes DM Sans e Manrope vêm do Google Fonts e têm alternativas locais. A interface usa CSS responsivo e respeita movimento reduzido.
 
 Telefone e localização comercial (Estado de São Paulo) já foram informados. A abrangência de atendimento por cidade ainda deve ser confirmada.
+
+## Telefone para ligações
+O telefone único em `company.whatsapp` também gera `phoneUrl` (tel:) e `phoneDisplay`. Antes da publicação, **confirmar com o proprietário que +55 (11) 99695-9997 recebe chamadas comuns** e atualizar `callsConfirmed`. Atualmente essa confirmação está pendente.
+A faixa de contato aparece até 900 px; o espaço inferior reservado inclui a área segura do dispositivo.
