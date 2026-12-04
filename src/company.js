@@ -1,8 +1,8 @@
 // Preencha apenas informações confirmadas. Telefone: somente dígitos, país + DDD + número.
 export const company = {
   name: 'Almir Sondas',
-  whatsapp: '5511996959997', // Número único para WhatsApp e ligações.
-  callsConfirmed: false, // Confirmar recebimento de chamadas comuns com o proprietário antes de publicar.
+  whatsapp: '5511974575136', // Número único para WhatsApp e ligações.
+  callsConfirmed: true,
   location: 'Estado de São Paulo',
   businessInfo: '',
   regions: [],
@@ -18,7 +18,7 @@ export const needs = [
   {
     "id": "necessidade-1",
     "title": "Quero perfurar meu poço",
-    "description": "Está planejando um poço para sua casa, propriedade rural ou empresa? O primeiro passo é avaliar as condições do local e a necessidade de abastecimento para orientar o projeto.",
+    "description": "Perfuração para casas, propriedades rurais e empresas. Avaliamos o local e a necessidade de abastecimento para orientar a solução.",
     "button": "Conversar sobre perfuração",
     "message": "Olá, equipe Almir Sondas! Vim pelo site e quero conversar sobre a perfuração de um poço. Como funciona a avaliação?",
     "icon": "drill",
@@ -28,9 +28,9 @@ export const needs = [
   {
     "id": "necessidade-2",
     "title": "Está enfrentando problemas com acesso à água?",
-    "description": "Falta de água ou abastecimento irregular atrapalham a rotina. Conte como é o abastecimento no seu imóvel para avaliarmos as possibilidades de atendimento.",
+    "description": "Falta de água ou abastecimento irregular atrapalham a rotina. Conte como é seu abastecimento para avaliarmos as possibilidades de atendimento.",
     "button": "Buscar uma solução",
-    "message": "Olá, equipe Almir Sondas! Estou enfrentando problemas com acesso à água e gostaria de conversar sobre as possibilidades para meu imóvel.",
+    "message": "Olá, equipe Almir Sondas! Estou enfrentando problemas com acesso à água e gostaria de conversar sobre as possibilidades para meu abastecimento.",
     "icon": "droplet",
     "confirmed": false,
     "visible": true
@@ -38,7 +38,7 @@ export const needs = [
   {
     "id": "necessidade-3",
     "title": "Seu poço semi-artesiano sujou?",
-    "description": "Percebeu areia, água turva ou mudança de cor? Esses sinais precisam de avaliação para identificar a origem e verificar a necessidade de limpeza ou manutenção. A aparência da água, sozinha, não confirma sua qualidade.",
+    "description": "Areia, água turva ou mudança de cor precisam de avaliação para identificar a necessidade de limpeza ou manutenção. A aparência não confirma a qualidade da água.",
     "button": "Solicitar avaliação do poço",
     "message": "Olá, equipe Almir Sondas! Percebi sujeira ou alterações na água do meu poço e gostaria de solicitar uma avaliação.",
     "icon": "waves",
@@ -48,7 +48,7 @@ export const needs = [
   {
     "id": "necessidade-4",
     "title": "Minha bomba queimou. E agora?",
-    "description": "A bomba parou de funcionar? Isso pode ter diferentes causas e nem sempre significa que ela queimou. Uma avaliação do equipamento e do sistema ajuda a identificar o problema e definir os próximos passos.",
+    "description": "A bomba parou? Nem sempre significa que queimou. Uma avaliação do equipamento e do sistema identifica o problema e orienta os próximos passos.",
     "button": "Pedir avaliação da bomba",
     "message": "Olá, equipe Almir Sondas! A bomba do meu poço parou de funcionar e preciso de uma avaliação.",
     "icon": "wrench",
@@ -68,7 +68,7 @@ export const needs = [
   {
     "id": "necessidade-6",
     "title": "Quero cuidar do meu poço",
-    "description": "Acompanhar o funcionamento do poço e do sistema de bombeamento ajuda a identificar alterações. Converse com a equipe sobre a avaliação e os cuidados indicados para seu caso.",
+    "description": "Cuide do poço e do sistema de bombeamento para identificar alterações. Solicite uma avaliação e conheça os cuidados indicados para seu caso.",
     "button": "Conversar sobre manutenção",
     "message": "Olá, equipe Almir Sondas! Gostaria de conversar sobre avaliação e manutenção do meu poço.",
     "icon": "check",
